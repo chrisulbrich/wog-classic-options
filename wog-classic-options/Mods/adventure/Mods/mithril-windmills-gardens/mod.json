@@ -1,6 +1,6 @@
 {
-	"name": "Mithril from Windmills and Gardens (WoG 171)",
-	"description": "WoG option 171 (script 36). Every week each Windmill has a 10% chance to give 3-6 Mithril instead of another resource, and each Mystical Garden a 10% chance to give 5 Mithril instead of 5 Gems or 500 Gold. Needs the WoG submod 'Mithril'.\n\nDifference to WoG: the Mithril amount of a Garden is not documented in WoG; 5 (like the Gems) is our reading of the script.",
+	"name": "Mithril from Windmills and Gardens",
+	"description": "*(WoG 171)*\n\nWindmills and Mystical Gardens sometimes give Mithril.\n\n**Chance per week**\n\n- Windmill: 10% for 3-6 Mithril instead of another resource\n- Mystical Garden: 10% for 5 Mithril instead of 5 Gems or 500 Gold\n\n**Requires**\n\n- The submod 'Mithril' of the WoG mod\n\n**Differences to WoG**\n\n- The Mithril amount of a Garden is not documented in WoG; 5 (like the Gems) is our reading of the script.",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.5.0",
 	"modType": "Mechanics",

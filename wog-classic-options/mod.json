@@ -1,8 +1,8 @@
 {
 	"name" : "WoG Classic Options",
-	"description" : "Classic Wake of Gods 3.58 options for VCMI that the WoG mod does not cover yet. Each option is a submod that can be switched on or off in the Launcher, like the WoGify options dialog in the original WoG.",
+	"description" : "Classic Wake of Gods 3.58 options for VCMI that the WoG mod does not cover yet.\n\nEach option is a submod that you can switch on or off, like in the WoGify options dialog of the original WoG. Every description starts with one sentence that says what the option does; details and differences to WoG follow below.",
 	"author" : "chrisulbrich (with Claude)",
-	"version" : "0.8.0",
+	"version" : "0.8.1",
 	"licenseName" : "GNU General Public License v2.0 or later",
 	"licenseURL" : "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
 	"modType" : "Mechanics",
@@ -22,6 +22,7 @@
 		"0.6.1" : [ "First Aid II (WoG 190): extra tents per hero level and Cure with every tent heal; needs the First Aid Tent module of Enhanced War Machines I" ],
 		"0.7.0" : [ "Artillery (WoG 201): ballista shot before the battle", "Luck (WoG 206): up to three lucky stacks per battle", "Eagle Eye II (WoG 202): counter beneficial enemy spells", "Enhanced Protection: a resisted spell shows the magic resistance effect" ],
 		"0.7.1" : [ "Living Scrolls (WoG 33): equipped spell scrolls cast their spell by themselves" ],
-		"0.8.0" : [ "First public version. Renamed from 'WoG Options' (wog-options) to 'WoG Classic Options' (wog-classic-options): remove the old mod before installing", "English only", "Presets renamed; new preset with the default options of WoG 3.58" ]
+		"0.8.0" : [ "First public version. Renamed from 'WoG Options' (wog-options) to 'WoG Classic Options' (wog-classic-options): remove the old mod before installing", "English only", "Presets renamed; new preset with the default options of WoG 3.58" ],
+		"0.8.1" : [ "Descriptions rewritten: one sentence says what the option does, details follow as lists", "WoG option numbers moved from the names to a subtitle" ]
 	}
 }

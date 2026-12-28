@@ -1,6 +1,6 @@
 {
 	"name": "Artifacts",
-	"description": "WoG options that change artifacts. Only the parts that VCMI can express as configuration are included; see the description of each option.",
+	"description": "Options that change artifacts.",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.4.0",
 	"modType": "Artifacts"

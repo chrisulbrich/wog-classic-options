@@ -50,27 +50,27 @@ You can change every option in the Launcher under **Mods → WoG Classic Options
 
 | WoG | Option | 3.58 | Plus | What it does |
 |---|---|---|---|---|
-| 132 | Richer Treasure Chests | on | on | Standard Treasure Chests: 8% contain 2500 gold (or 2000 experience) and 2% contain 3000 gold (or 2500 experience). |
-| 171 | Mithril from Windmills and Gardens | on | on | Every week each Windmill has a 10% chance to give 3-6 Mithril instead of another resource, and each Mystical Garden a 10% chance to give 5 Mithril instead of 5 Gems or 500 Gold. |
-| 33 | Living Scrolls | on | on | Spell scrolls become Living Scrolls: from the second round on, each equipped scroll gives a 20% chance per round that one of them casts its spell by itself, at Basic level with the hero's spell power, on a random valid target (enemies for harmful spells, own troops for beneficial ones). |
-| 71 | Enhanced Artifacts | – | on | Pendants of Dispassion, Second Sight, Holiness, Free Will and Total Recall keep Basic Bloodlust, Air Shield, Bless, Stone Skin and Precision (shooters) on your troops; the four elemental orbs give the matching Protection spell; the Orb of Vulnerability gives Disease to enemy troops. |
-| 55 | Enhanced War Machines II | – | – | Only the fixed values: Ballista damage 4-6 (H3: 2-3), First Aid Tent and Ammo Cart 150 health, all three cost 1000 gold. |
-| 67 | Neutral Town | – | on | The Conflux town recruits neutral creatures: Halfling/Rogue, Boar/Nomad, Fire/Air Messenger, Werewolf/Troll, Sorceress/Enchanter, Hell Steed/Nightmare, Gorynych/Rust Dragon. |
-| 173 | Extended Creature Upgrades | – | on | New upgrades at the Hill Fort: Zealot → War Zealot, Archangel → Supreme Archangel, Grand Elf → Sylvan Centaur, Gold Dragon → Diamond Dragon, Master Gremlin → Santa Gremlin, Iron Golem → Gold Golem → Diamond Golem, Titan → Lord of Thunder, Arch Devil → Hell Baron, Zombie → Mummy, Ghost Dragon → Blood Dragon, Black Dragon → Darkness Dragon, Ancient Behemoth → Ghost Behemoth, Chaos Hydra → Hell Hydra, Phoenix → Sacred Phoenix, Sharpshooter → Arctic Sharpshooter → Lava Sharpshooter, Enchanter ↔ Arcane Sorceress, Storm/Magma/Energy/Ice Elemental → Air/Earth/Fire/Water Messenger. |
-| 37 | Rebalanced Creatures | – | – | Changes 14 creatures, mainly in Inferno and Fortress: Imps/Familiars +5 growth, Hell Hounds/Cerberi +1 growth, tougher Gogs, Magogs, Horned Demons and Efreet Sultans, cheaper Pit Lords and Arch Devils, Lizard Warriors shoot twice (but weaker), Wyvern Monarchs +2 Attack/+1 Defense, Chaos Hydras +2 Attack, +50 HP and +2 Speed (cost +500), Phoenixes -50 HP. |
-| 198 | Rebalanced Hero Abilities | – | on | 73 heroes get changed starting skills, spells, specialties or primary skills, and some get daily 'blessings' (gold, spell points or movement). |
-| 199 | Rebalanced Starting Armies | – | on | 62 heroes start with changed troops, for example Rampart heroes with Centaurs instead of slow Dwarves and Tower heroes with Gargoyles instead of Golems. |
-| 35 | Mysticism I | on | on | Each day the hero regenerates 10% / 20% / 30% of maximum spell points, or the usual 2 / 3 / 4 if that is more (H3: 2 / 3 / 4). |
-| 190 | First Aid II | – | on | A hero with First Aid gets one extra First Aid Tent per hero level for each battle (two per level with the First Aid specialty: Rion, Gem, Verdish); a hero without a tent gets that many tents. |
-| 201 | Artillery | on | on | A hero with a Ballista fires once at the enemy army before the battle: 1-50 + hero level damage, doubled with an Ammo Cart and increased by another 100/200/300% with Basic/Advanced/Expert Artillery. |
-| 202 | Eagle Eye II | on | on | A hero with Eagle Eye counters a beneficial spell cast by the enemy hero with 10/20/30% chance (Basic/Advanced/Expert), plus 5% for Bird of Perception, 10% for Stoic Watchman, 15% for Emblem of Cognizance and another 30% when all three are worn. |
-| 203 | Estates I | on | on | In addition to the usual income, the hero generates 5 / 10 / 15 gold per hero level each day. |
-| 206 | Luck | on | on | Besides the normal Luck bonus, each army stack of a hero with Luck has a 10/20/30% chance (Basic/Advanced/Expert) to get +2 Attack, +2 Defense and Fortune for the battle; at most one/two/three stacks. |
-| 208 | Navigation | on | on | In addition to the usual sea movement bonus, the hero's troops gain +1 / +2 / +3 Attack and Defense in naval battles. |
-| 210 | Resistance II | on | on | Magic resistance of the hero's troops raised to 10% / 20% / 30% (H3: 5% / 10% / 20%). |
-| 213 | Sorcery II | on | on | Spell damage bonus raised to +10% / +20% / +30% (H3: +5% / +10% / +15%). |
-| 214 | Armorer | on | on | Damage taken by the hero's troops reduced by 10% / 15% / 20% (H3: 5% / 10% / 15%). |
-| 61 | Enhanced Protection from the Elements | – | on | Protection from Air, Fire, Water and Earth also protect against the non-damage spells of their school: a protected troop resists Curse, Misfortune, Berserk and Blind (Fire), Weakness and Forgetfulness (Water), Disrupting Ray and Hypnotize (Air), Sorrow and Slow (Earth) with 20% chance if the protection was cast without the school skill, 33% at Basic and 50% at Advanced or Expert. |
+| 132 | Richer Treasure Chests | on | on | Some Treasure Chests contain more gold or experience than usual. |
+| 171 | Mithril from Windmills and Gardens | on | on | Windmills and Mystical Gardens sometimes give Mithril. |
+| 33 | Living Scrolls | on | on | Equipped spell scrolls cast their spells by themselves in combat. |
+| 71 | Enhanced Artifacts | – | on | Makes many weak artifacts stronger, mainly pendants, orbs and the Conjuring set. |
+| 55 | Enhanced War Machines II | – | – | Makes Ballista, First Aid Tent and Ammo Cart stronger, at a price of 1000 gold each. |
+| 67 | Neutral Town | – | on | The Conflux town recruits neutral creatures instead of Elementals. |
+| 173 | Extended Creature Upgrades | – | on | Adds new creature upgrades at the Hill Fort. |
+| 37 | Rebalanced Creatures | – | – | Changes 14 creatures, mainly in Inferno and Fortress. Off by default, as in WoG. |
+| 198 | Rebalanced Hero Abilities | – | on | Changes the skills, spells, specialties or primary skills of 73 heroes. |
+| 199 | Rebalanced Starting Armies | – | on | Gives 62 heroes a different starting army. |
+| 35 | Mysticism I | on | on | Mysticism restores a percentage of the hero's maximum spell points each day. |
+| 190 | First Aid II | – | on | Heroes with First Aid bring more First Aid Tents into battle, and each heal also casts Cure. |
+| 201 | Artillery | on | on | A hero with a Ballista fires one extra shot at the enemy army before the battle. |
+| 202 | Eagle Eye II | on | on | A hero with Eagle Eye can counter beneficial spells of the enemy hero. |
+| 203 | Estates I | on | on | Estates gives extra gold that grows with the hero's level. |
+| 206 | Luck | on | on | Luck makes some of the hero's troops 'lucky' for the whole battle. |
+| 208 | Navigation | on | on | Navigation makes the hero's troops stronger in naval battles. |
+| 210 | Resistance II | on | on | Resistance protects the hero's troops better against magic. |
+| 213 | Sorcery II | on | on | Sorcery increases spell damage more than in H3. |
+| 214 | Armorer | on | on | Armorer protects the hero's troops better. |
+| 61 | Enhanced Protection from the Elements | – | on | The four Protection spells can also block harmful spells that deal no damage. |
 
 ## Problems
 

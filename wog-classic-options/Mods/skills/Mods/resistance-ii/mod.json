@@ -1,6 +1,6 @@
 {
-	"name": "Resistance II (WoG 210)",
-	"description": "WoG option 210 (script 48). Magic resistance of the hero's troops raised to 10% / 20% / 30% (H3: 5% / 10% / 20%). The new combination artifact from WoG is not included.",
+	"name": "Resistance II",
+	"description": "*(WoG 210)*\n\nResistance protects the hero's troops better against magic.\n\n**Magic resistance (Basic / Advanced / Expert)**\n\n- With this option: 10% / 20% / 30%\n- H3: 5% / 10% / 20%\n\n**Not included**\n\n- The new combination artifact from WoG",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.1.0",
 	"modType": "Skills",

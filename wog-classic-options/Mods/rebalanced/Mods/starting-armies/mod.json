@@ -1,6 +1,6 @@
 {
-	"name" : "Rebalanced Starting Armies (WoG 199)",
-	"description" : "WoG option 199 (script 37). 62 heroes start with changed troops, for example Rampart heroes with Centaurs instead of slow Dwarves and Tower heroes with Gargoyles instead of Golems.\n\nDifferences to WoG:\n- WoG changed heroes on the map at game start and the tavern heroes separately. VCMI has one start army per hero, which combines both.\n- Drakon's extra Gnoll Marauder in a fourth slot is missing (VCMI start armies have at most 3 slots).",
+	"name" : "Rebalanced Starting Armies",
+	"description" : "*(WoG 199)*\n\nGives 62 heroes a different starting army.\n\n**Examples**\n\n- Rampart heroes: Centaurs instead of slow Dwarves\n- Tower heroes: Gargoyles instead of Golems\n\n**Differences to WoG**\n\n- Heroes have the same army on the map and in the tavern. WoG changed the two separately.\n- Drakon's extra Gnoll Marauder in a fourth slot is missing. VCMI allows only 3 slots.",
 	"author" : "chrisulbrich (with Claude)",
 	"version" : "0.2.0",
 	"modType" : "Heroes",

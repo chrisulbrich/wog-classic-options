@@ -1,6 +1,6 @@
 {
-	"name": "Armorer (WoG) (WoG 214)",
-	"description": "WoG option 214 (script 48). Damage taken by the hero's troops reduced by 10% / 15% / 20% (H3: 5% / 10% / 15%).",
+	"name": "Armorer",
+	"description": "*(WoG 214)*\n\nArmorer protects the hero's troops better.\n\n**Damage reduction (Basic / Advanced / Expert)**\n\n- With this option: 10% / 15% / 20%\n- H3: 5% / 10% / 15%",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.1.0",
 	"modType": "Skills",

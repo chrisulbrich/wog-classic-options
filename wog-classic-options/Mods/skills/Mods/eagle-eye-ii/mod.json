@@ -1,6 +1,6 @@
 {
-	"name": "Eagle Eye II (WoG 202)",
-	"description": "WoG option 202 (script 48). A hero with Eagle Eye counters a beneficial spell cast by the enemy hero with 10/20/30% chance (Basic/Advanced/Expert), plus 5% for Bird of Perception, 10% for Stoic Watchman, 15% for Emblem of Cognizance and another 30% when all three are worn. Countered: Shield, Air Shield, Fire Shield, the four Protections, Bless, Bloodlust, Precision, Stone Skin, Prayer, Mirth, Fortune, Haste and Counterstrike. The counter is reported in the battle log. The normal Eagle Eye (learning spells) stays.\n\nDifferences to WoG: the caster pays the full spell cost (WoG charged 8 spell points); Cure and spells cast by creatures are not countered; the spell's animation still plays.",
+	"name": "Eagle Eye II",
+	"description": "*(WoG 202)*\n\nA hero with Eagle Eye can counter beneficial spells of the enemy hero.\n\n**Chance**\n\n- Basic / Advanced / Expert: 10% / 20% / 30%\n- Bird of Perception: +5%\n- Stoic Watchman: +10%\n- Emblem of Cognizance: +15%\n- All three artifacts worn: another +30%\n\n**Spells that can be countered**\n\n- Shield, Air Shield, Fire Shield\n- Protection from Air, Fire, Water and Earth\n- Bless, Prayer, Mirth, Fortune\n- Bloodlust, Precision, Stone Skin\n- Haste, Counterstrike\n\n**Good to know**\n\n- The normal Eagle Eye (learning spells) stays.\n- The counter is reported in the battle log.\n\n**Differences to WoG**\n\n- The caster pays the full spell cost (WoG: 8 spell points).\n- Cure and spells cast by creatures are not countered.\n- The animation of the countered spell still plays.",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.7.0",
 	"modType": "Skills",

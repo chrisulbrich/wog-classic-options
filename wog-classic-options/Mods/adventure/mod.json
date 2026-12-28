@@ -1,6 +1,6 @@
 {
 	"name": "Adventure Map",
-	"description": "WoG options that change objects on the adventure map. Only the parts that VCMI can express as configuration are included; see the description of each option.",
+	"description": "Options that change objects on the adventure map.",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.5.0",
 	"modType": "Mechanics"

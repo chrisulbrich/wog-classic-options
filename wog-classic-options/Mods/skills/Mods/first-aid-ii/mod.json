@@ -1,6 +1,6 @@
 {
-	"name": "First Aid II (WoG 190)",
-	"description": "WoG option 190 (script 64, First Aid Enhanced). A hero with First Aid gets one extra First Aid Tent per hero level for each battle (two per level with the First Aid specialty: Rion, Gem, Verdish); a hero without a tent gets that many tents. Every heal of the tents also casts Cure on the healed stack at the hero's First Aid level (Expert: Mass Cure) with spell power equal to the number of tents. Needs the First Aid Tent module of Enhanced War Machines I (WoG mod), whose tent heal does not grow with the number of tents.\n\nDifferences to WoG: the specialty's temporary Cure, Animate Dead and Resurrection spells and the restored tent after battle are missing (they need scripts outside combat). The extra heal action of Enhanced War Machines I that restores fallen stacks does not cast Cure.",
+	"name": "First Aid II",
+	"description": "*(WoG 190)*\n\nHeroes with First Aid bring more First Aid Tents into battle, and each heal also casts Cure.\n\n**Extra tents per battle**\n\n- One per hero level\n- Two per hero level for the First Aid specialists Rion, Gem and Verdish\n- Also for heroes who have no tent\n\n**Cure with every heal**\n\n- Level: the hero's First Aid level (Expert: Mass Cure)\n- Spell power: the number of tents\n\n**Requires**\n\n- The First Aid Tent module of 'Enhanced War Machines I' (WoG mod)\n\n**Differences to WoG**\n\n- The specialists do not get temporary Cure, Animate Dead and Resurrection spells.\n- A lost tent is not restored after the battle.\n- The action of Enhanced War Machines I that restores fallen stacks does not cast Cure.",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.6.1",
 	"modType": "Skills",

@@ -1,6 +1,6 @@
 {
-	"name": "Sorcery II (WoG 213)",
-	"description": "WoG option 213 (script 48). Spell damage bonus raised to +10% / +20% / +30% (H3: +5% / +10% / +15%).",
+	"name": "Sorcery II",
+	"description": "*(WoG 213)*\n\nSorcery increases spell damage more than in H3.\n\n**Spell damage (Basic / Advanced / Expert)**\n\n- With this option: +10% / +20% / +30%\n- H3: +5% / +10% / +15%",
 	"author": "chrisulbrich (with Claude)",
 	"version": "0.1.0",
 	"modType": "Skills",

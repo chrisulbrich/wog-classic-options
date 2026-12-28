@@ -1,6 +1,6 @@
 {
 	"name" : "Rebalanced Factions",
-	"description" : "WoG script 37 'Rebalanced Factions' by Steven Lynch: hero abilities (option 198), starting armies (option 199) and, off by default, rebalanced creatures (option 37). Generated from the original ERM script, using the variant for these WoG settings: Rebalanced Creatures (option 37) off; Hero Specialization Boost off; Estates I, Neutral Town and Learning II on.",
+	"description" : "Balance changes for heroes, starting armies and creatures by Steven Lynch (WoG script 37).\n\n- **Rebalanced Hero Abilities** (option 198)\n- **Rebalanced Starting Armies** (option 199)\n- **Rebalanced Creatures** (option 37), off by default\n\n**Variant used**\n\nScript 37 depends on other WoG options. This mod uses the variant for:\n\n- On: Estates I, Neutral Town, Learning II\n- Off: Rebalanced Creatures, Hero Specialization Boost",
 	"author" : "chrisulbrich (with Claude)",
 	"version" : "0.3.0",
 	"modType" : "Heroes"
