@@ -1,0 +1,80 @@
+{
+	"core:windmill": {
+		"types": {
+			"windmill": {
+				"rewards": [
+					{
+						"message": 170,
+						"appearChance": {
+							"max": 10
+						},
+						"resources": [
+							{
+								"anyOf": [
+									"mithril"
+								],
+								"min": 3,
+								"max": 6
+							}
+						]
+					},
+					{
+						"message": 170,
+						"appearChance": {
+							"min": 10
+						},
+						"resources": [
+							{
+								"anyOf": [
+									"ore",
+									"mercury",
+									"gems",
+									"sulfur",
+									"crystal"
+								],
+								"min": 3,
+								"max": 6
+							}
+						]
+					}
+				]
+			}
+		}
+	},
+	"core:mysticalGarden": {
+		"types": {
+			"mysticalGarden": {
+				"rewards": [
+					{
+						"message": 92,
+						"appearChance": {
+							"max": 10
+						},
+						"resources": {
+							"mithril": 5
+						}
+					},
+					{
+						"message": 92,
+						"appearChance": {
+							"min": 10,
+							"max": 55
+						},
+						"resources": {
+							"gems": 5
+						}
+					},
+					{
+						"message": 92,
+						"appearChance": {
+							"min": 55
+						},
+						"resources": {
+							"gold": 500
+						}
+					}
+				]
+			}
+		}
+	}
+}

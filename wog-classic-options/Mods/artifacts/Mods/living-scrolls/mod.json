@@ -1,0 +1,13 @@
+{
+	"name": "Living Scrolls (WoG 33)",
+	"description": "WoG option 33 (script 33). Spell scrolls become Living Scrolls: from the second round on, each equipped scroll gives a 20% chance per round that one of them casts its spell by itself, at Basic level with the hero's spell power, on a random valid target (enemies for harmful spells, own troops for beneficial ones). As in WoG only for the attacking hero and only when the defender has no hero (monsters, creature banks, towns without a hero) - for human and computer players alike. The cast is reported in the battle log.\n\nDifferences to WoG: scrolls with spells aimed at a hex instead of a stack (Quicksand, Land Mine, Force Field, Fire Wall, Earthquake, Remove Obstacle, Frost Ring, Teleport) stay passive. As in WoG, adventure spells, summoning, Death Ripple, Destroy Undead, Armageddon, Dispel, Resurrection, Animate Dead, Sacrifice and Clone stay passive. The anti-magic garrison exception of WoG is not checked.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.7.1",
+	"modType": "Artifacts",
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	]
+}

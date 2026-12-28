@@ -1,0 +1,87 @@
+{
+	"core:imp": {
+		"growth": 20
+	},
+	"core:familiar": {
+		"growth": 20
+	},
+	"core:gog": {
+		"defense": 5,
+		"hitPoints": 15,
+		"cost": {
+			"gold": 135
+		}
+	},
+	"core:magog": {
+		"hitPoints": 15,
+		"defense": 5,
+		"damage": {
+			"max": 5
+		}
+	},
+	"core:hellHound": {
+		"growth": 6
+	},
+	"core:cerberus": {
+		"growth": 6
+	},
+	"core:hornedDemon": {
+		"hitPoints": 45,
+		"damage": {
+			"max": 10
+		},
+		"cost": {
+			"gold": 290
+		}
+	},
+	"core:pitLord": {
+		"cost": {
+			"gold": 675
+		}
+	},
+	"core:efreetSultan": {
+		"defense": 15,
+		"hitPoints": 100,
+		"cost": {
+			"gold": 1150
+		}
+	},
+	"core:archDevil": {
+		"cost": {
+			"gold": 3900
+		}
+	},
+	"core:lizardWarrior": {
+		"abilities": {
+			"wogDoubleShot": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1,
+				"effectRange": "ONLY_DISTANCE_FIGHT",
+				"description": "@creatures.core.marksman.bonus.extraAttack"
+			}
+		},
+		"attack": 5,
+		"defense": 6,
+		"damage": {
+			"max": 3
+		},
+		"cost": {
+			"gold": 160
+		}
+	},
+	"core:wyvernMonarch": {
+		"attack": 16,
+		"defense": 15
+	},
+	"core:chaosHydra": {
+		"attack": 20,
+		"hitPoints": 300,
+		"speed": 9,
+		"cost": {
+			"gold": 4000
+		}
+	},
+	"core:phoenix": {
+		"hitPoints": 150
+	}
+}

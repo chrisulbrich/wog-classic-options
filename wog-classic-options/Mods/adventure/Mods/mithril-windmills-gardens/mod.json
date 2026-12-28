@@ -1,0 +1,13 @@
+{
+	"name": "Mithril from Windmills and Gardens (WoG 171)",
+	"description": "WoG option 171 (script 36). Every week each Windmill has a 10% chance to give 3-6 Mithril instead of another resource, and each Mystical Garden a 10% chance to give 5 Mithril instead of 5 Gems or 500 Gold. Needs the WoG submod 'Mithril'.\n\nDifference to WoG: the Mithril amount of a Garden is not documented in WoG; 5 (like the Gems) is our reading of the script.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.5.0",
+	"modType": "Mechanics",
+	"depends": [
+		"wake-of-gods.mithril"
+	],
+	"objects": [
+		"config/objects.json"
+	]
+}

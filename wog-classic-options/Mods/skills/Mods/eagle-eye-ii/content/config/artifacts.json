@@ -1,0 +1,32 @@
+{
+	"core:birdOfPerception": {
+		"bonuses": {
+			"wogEagleEyeBird": {
+				"type": "NONE",
+				"val": 5,
+				"stacking": "wogEagleEye.bird",
+				"hidden": true
+			}
+		}
+	},
+	"core:stoicWatchman": {
+		"bonuses": {
+			"wogEagleEyeWatchman": {
+				"type": "NONE",
+				"val": 10,
+				"stacking": "wogEagleEye.watchman",
+				"hidden": true
+			}
+		}
+	},
+	"core:emblemOfCognizance": {
+		"bonuses": {
+			"wogEagleEyeEmblem": {
+				"type": "NONE",
+				"val": 15,
+				"stacking": "wogEagleEye.emblem",
+				"hidden": true
+			}
+		}
+	}
+}

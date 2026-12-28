@@ -1,0 +1,10 @@
+{
+	"name": "Estates I (WoG 203)",
+	"description": "WoG option 203 (script 48). In addition to the usual income, the hero generates 5 / 10 / 15 gold per hero level each day. Not included: the weekly 1-3 units of a random resource (needs a weekly event that VCMI does not offer to mods).",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.1.0",
+	"modType": "Skills",
+	"skills": [
+		"config/skills.json"
+	]
+}

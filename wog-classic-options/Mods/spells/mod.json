@@ -1,0 +1,7 @@
+{
+	"name": "Spells",
+	"description": "WoG options that change how spells work in combat. These use Lua battle scripts, available since VCMI 1.8.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.6.0",
+	"modType": "Mechanics"
+}

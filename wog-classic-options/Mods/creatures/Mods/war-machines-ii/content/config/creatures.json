@@ -1,0 +1,23 @@
+{
+	"core:ballista": {
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"cost": {
+			"gold": 1000
+		}
+	},
+	"core:firstAidTent": {
+		"hitPoints": 150,
+		"cost": {
+			"gold": 1000
+		}
+	},
+	"core:ammoCart": {
+		"hitPoints": 150,
+		"cost": {
+			"gold": 1000
+		}
+	}
+}

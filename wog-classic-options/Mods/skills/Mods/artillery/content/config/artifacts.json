@@ -1,0 +1,28 @@
+{
+	"core:ballista": {
+		"bonuses": {
+			"wogArtilleryShot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "preBattleShot",
+				"val": 1
+			},
+			"wogArtilleryHeroLevel": {
+				"type": "NONE",
+				"val": 1,
+				"stacking": "wogArtillery.heroLevel",
+				"hidden": true,
+				"updater": "TIMES_HERO_LEVEL"
+			}
+		}
+	},
+	"core:ammoCart": {
+		"bonuses": {
+			"wogArtilleryAmmoCart": {
+				"type": "NONE",
+				"val": 1,
+				"stacking": "wogArtillery.ammoCart",
+				"hidden": true
+			}
+		}
+	}
+}

@@ -1,0 +1,91 @@
+{
+	"core:navigation": {
+		"basic": {
+			"description": "{Basic Navigation}\n\nIncreases the hero's movement on water by 50%. In naval battles the hero's troops gain +1 Attack and +1 Defense.",
+			"effects": {
+				"wogNavalAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"valueType": "BASE_NUMBER",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "TERRAIN_LIMITER",
+							"terrain": "water"
+						}
+					]
+				},
+				"wogNavalDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"valueType": "BASE_NUMBER",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "TERRAIN_LIMITER",
+							"terrain": "water"
+						}
+					]
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Navigation}\n\nIncreases the hero's movement on water by 100%. In naval battles the hero's troops gain +2 Attack and +2 Defense.",
+			"effects": {
+				"wogNavalAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"valueType": "BASE_NUMBER",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "TERRAIN_LIMITER",
+							"terrain": "water"
+						}
+					]
+				},
+				"wogNavalDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"valueType": "BASE_NUMBER",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "TERRAIN_LIMITER",
+							"terrain": "water"
+						}
+					]
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Navigation}\n\nIncreases the hero's movement on water by 150%. In naval battles the hero's troops gain +3 Attack and +3 Defense.",
+			"effects": {
+				"wogNavalAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"valueType": "BASE_NUMBER",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "TERRAIN_LIMITER",
+							"terrain": "water"
+						}
+					]
+				},
+				"wogNavalDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"valueType": "BASE_NUMBER",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "TERRAIN_LIMITER",
+							"terrain": "water"
+						}
+					]
+				}
+			}
+		}
+	}
+}

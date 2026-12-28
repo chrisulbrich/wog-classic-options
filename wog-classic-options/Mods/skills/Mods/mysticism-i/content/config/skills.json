@@ -1,0 +1,31 @@
+{
+	"core:mysticism": {
+		"basic": {
+			"description": "{Basic Mysticism}\n\nBasic Mysticism allows your hero to regenerate 10% of maximum spell points per day (at least 2).",
+			"effects": {
+				"wogPercentRegeneration": {
+					"type": "MANA_PERCENTAGE_REGENERATION",
+					"val": 10
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Mysticism}\n\nAdvanced Mysticism allows your hero to regenerate 20% of maximum spell points per day (at least 3).",
+			"effects": {
+				"wogPercentRegeneration": {
+					"type": "MANA_PERCENTAGE_REGENERATION",
+					"val": 20
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Mysticism}\n\nExpert Mysticism allows your hero to regenerate 30% of maximum spell points per day (at least 4).",
+			"effects": {
+				"wogPercentRegeneration": {
+					"type": "MANA_PERCENTAGE_REGENERATION",
+					"val": 30
+				}
+			}
+		}
+	}
+}

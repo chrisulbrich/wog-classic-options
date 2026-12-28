@@ -1,0 +1,40 @@
+{
+	"core:estates": {
+		"basic": {
+			"description": "{Basic Estates}\n\nYour hero contributes 125 gold per day to your cause, plus 5 gold per hero level.",
+			"effects": {
+				"wogGoldPerLevel": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"valueType": "BASE_NUMBER",
+					"val": 5,
+					"updater": "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Estates}\n\nYour hero contributes 250 gold per day to your cause, plus 10 gold per hero level.",
+			"effects": {
+				"wogGoldPerLevel": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"valueType": "BASE_NUMBER",
+					"val": 10,
+					"updater": "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Estates}\n\nYour hero contributes 500 gold per day to your cause, plus 15 gold per hero level.",
+			"effects": {
+				"wogGoldPerLevel": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"valueType": "BASE_NUMBER",
+					"val": 15,
+					"updater": "TIMES_HERO_LEVEL"
+				}
+			}
+		}
+	}
+}

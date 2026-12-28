@@ -1,0 +1,10 @@
+{
+	"name": "Navigation (WoG) (WoG 208)",
+	"description": "WoG option 208 (script 48). In addition to the usual sea movement bonus, the hero's troops gain +1 / +2 / +3 Attack and Defense in naval battles. Technically the bonus applies whenever the hero stands on water, so it also shows in the hero screen while sailing.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.1.0",
+	"modType": "Skills",
+	"skills": [
+		"config/skills.json"
+	]
+}

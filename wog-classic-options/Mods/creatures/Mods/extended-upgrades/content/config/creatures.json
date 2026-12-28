@@ -1,0 +1,117 @@
+{
+	"core:zealot": {
+		"upgrades": [
+			"warZealot"
+		]
+	},
+	"core:archangel": {
+		"upgrades": [
+			"supremeArchangel"
+		]
+	},
+	"core:grandElf": {
+		"upgrades": [
+			"sylvanCentaur"
+		]
+	},
+	"core:goldDragon": {
+		"upgrades": [
+			"diamondDragon"
+		]
+	},
+	"core:masterGremlin": {
+		"upgrades": [
+			"santaGremlin"
+		]
+	},
+	"core:stoneGolem": {
+		"upgrades": [
+			"core:goldGolem"
+		]
+	},
+	"core:titan": {
+		"upgrades": [
+			"lordOfThunder"
+		]
+	},
+	"core:archDevil": {
+		"upgrades": [
+			"hellBaron"
+		]
+	},
+	"core:zombieLord": {
+		"upgrades": [
+			"core:mummy"
+		]
+	},
+	"core:ghostDragon": {
+		"upgrades": [
+			"bloodDragon"
+		]
+	},
+	"core:blackDragon": {
+		"upgrades": [
+			"darknessDragon"
+		]
+	},
+	"core:ancientBehemoth": {
+		"upgrades": [
+			"ghostBehemoth"
+		]
+	},
+	"core:chaosHydra": {
+		"upgrades": [
+			"hellHydra"
+		]
+	},
+	"core:goldGolem": {
+		"upgrades": [
+			"core:diamondGolem"
+		]
+	},
+	"core:phoenix": {
+		"upgrades": [
+			"sacredPhoenix"
+		]
+	},
+	"core:sharpshooter": {
+		"upgrades": [
+			"arcticSharpshooter"
+		]
+	},
+	"wake-of-gods.creatures:arcticSharpshooter": {
+		"upgrades": [
+			"lavaSharpshooter"
+		]
+	},
+	"core:enchanter": {
+		"upgrades": [
+			"wogSorceress"
+		]
+	},
+	"wake-of-gods.creatures:wogSorceress": {
+		"upgrades": [
+			"core:enchanter"
+		]
+	},
+	"core:stormElemental": {
+		"upgrades": [
+			"airMessenger"
+		]
+	},
+	"core:magmaElemental": {
+		"upgrades": [
+			"earthMessenger"
+		]
+	},
+	"core:energyElemental": {
+		"upgrades": [
+			"fireMessenger"
+		]
+	},
+	"core:iceElemental": {
+		"upgrades": [
+			"waterMessenger"
+		]
+	}
+}

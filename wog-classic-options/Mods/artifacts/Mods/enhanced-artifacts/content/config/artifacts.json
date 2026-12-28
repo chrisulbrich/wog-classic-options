@@ -1,0 +1,397 @@
+{
+	"core:statesmansMedal": {
+		"class": "TREASURE"
+	},
+	"core:diplomatsRing": {
+		"class": "TREASURE"
+	},
+	"core:ambassadorsSash": {
+		"class": "TREASURE"
+	},
+	"core:ringOfLife": {
+		"class": "TREASURE"
+	},
+	"core:vialOfLifeblood": {
+		"class": "MINOR"
+	},
+	"core:pendantOfLife": {
+		"text": {
+			"description": "{Pendant of Life}\n\nWearing this item renders your units immune to the Death Ripple spell.\n\nWoG: Living troops also get extra health depending on their level: +1 / 3 / 6 / 10 / 15 / 25 / 50 (levels 1-7)."
+		},
+		"class": "MAJOR",
+		"value": 5000,
+		"bonuses": {
+			"wogHealthLevel1": {
+				"type": "STACK_HEALTH",
+				"val": 1,
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 1,
+						"maxLevel": 2
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				]
+			},
+			"wogHealthLevel2": {
+				"type": "STACK_HEALTH",
+				"val": 3,
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 2,
+						"maxLevel": 3
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				]
+			},
+			"wogHealthLevel3": {
+				"type": "STACK_HEALTH",
+				"val": 6,
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 3,
+						"maxLevel": 4
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				]
+			},
+			"wogHealthLevel4": {
+				"type": "STACK_HEALTH",
+				"val": 10,
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 4,
+						"maxLevel": 5
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				]
+			},
+			"wogHealthLevel5": {
+				"type": "STACK_HEALTH",
+				"val": 15,
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 5,
+						"maxLevel": 6
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				]
+			},
+			"wogHealthLevel6": {
+				"type": "STACK_HEALTH",
+				"val": 25,
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 6,
+						"maxLevel": 7
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				]
+			},
+			"wogHealthLevel7": {
+				"type": "STACK_HEALTH",
+				"val": 50,
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 7,
+						"maxLevel": 99
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "LIVING"
+					}
+				]
+			}
+		}
+	},
+	"core:pendantOfDeath": {
+		"text": {
+			"description": "{Pendant of Death}\n\nWearing this item renders your units immune to the Destroy Undead spell.\n\nWoG: Undead troops also get +5 Attack, +5 Defense and +1 Speed."
+		},
+		"class": "MAJOR",
+		"value": 4000,
+		"bonuses": {
+			"wogUndeadAttack": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "attack",
+				"val": 5,
+				"limiters": [
+					"IS_UNDEAD"
+				]
+			},
+			"wogUndeadDefence": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "defence",
+				"val": 5,
+				"limiters": [
+					"IS_UNDEAD"
+				]
+			},
+			"wogUndeadSpeed": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"limiters": [
+					"IS_UNDEAD"
+				]
+			}
+		}
+	},
+	"core:pendantOfDispassion": {
+		"text": {
+			"description": "{Pendant of Dispassion}\n\nWearing this item renders your units immune to the Berserk spell.\n\nWoG: Your troops are under Basic Bloodlust during the whole combat."
+		},
+		"class": "MINOR",
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "bloodlust"
+				}
+			}
+		}
+	},
+	"core:pendantOfSecondSight": {
+		"text": {
+			"description": "{Pendant of Second Sight}\n\nWearing this item renders your units immune to the Blind spell.\n\nWoG: Your troops are under Basic Air Shield during the whole combat."
+		},
+		"class": "MINOR",
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "airShield"
+				}
+			}
+		}
+	},
+	"core:pendantOfHoliness": {
+		"text": {
+			"description": "{Pendant of Holiness}\n\nWearing this item renders your units immune to the Curse spell.\n\nWoG: Your troops are under Basic Bless during the whole combat."
+		},
+		"class": "MAJOR",
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "bless"
+				}
+			}
+		}
+	},
+	"core:pendantOfFreeWill": {
+		"text": {
+			"description": "{Pendant of Free Will}\n\nWearing this item renders your units immune to the Hypnotize spell.\n\nWoG: Your troops are under Basic Stone Skin during the whole combat."
+		},
+		"class": "MINOR",
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "stoneSkin"
+				}
+			}
+		}
+	},
+	"core:pendantOfTotalRecall": {
+		"text": {
+			"description": "{Pendant of Total Recall}\n\nWearing this item renders your units immune to the Forgetfulness spell.\n\nWoG: Your troops are under Basic Precision (shooters only) during the whole combat."
+		},
+		"class": "MINOR",
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "precision"
+				},
+				"limiters": [
+					"SHOOTER_ONLY"
+				]
+			}
+		}
+	},
+	"core:orbOfTheFirmament": {
+		"text": {
+			"description": "{Orb of the Firmament}\n\nThis powerful orb causes your Air spells to inflict an additional 50% damage.\n\nWoG: Your troops are under Basic Protection from Air during the whole combat."
+		},
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "protectAir"
+				}
+			}
+		}
+	},
+	"core:orbOfSilt": {
+		"text": {
+			"description": "{Orb of Silt}\n\nThis powerful orb causes your Earth spells to inflict an additional 50% damage.\n\nWoG: Your troops are under Basic Protection from Earth during the whole combat."
+		},
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "protectEarth"
+				}
+			}
+		}
+	},
+	"core:orbOfTempestuousFire": {
+		"text": {
+			"description": "{Orb of Tempestuous Fire}\n\nThis powerful orb causes your Fire spells to inflict an additional 50% damage.\n\nWoG: Your troops are under Basic Protection from Fire during the whole combat."
+		},
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "protectFire"
+				}
+			}
+		}
+	},
+	"core:orbOfDrivingRain": {
+		"text": {
+			"description": "{Orb of Driving Rain}\n\nThis powerful orb causes your Water spells to inflict an additional 50% damage.\n\nWoG: Your troops are under Basic Protection from Water during the whole combat."
+		},
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "protectWater"
+				}
+			}
+		}
+	},
+	"core:orbOfVulnerability": {
+		"text": {
+			"description": "{Orb of Vulnerability}\n\nDuring combat, this orb negates the natural magic resistance of all creatures on the battlefield.\n\nWoG: Enemy troops suffer from Basic Disease during the whole combat."
+		},
+		"bonuses": {
+			"wogEnchanted": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchantedOnce",
+				"val": 1,
+				"addInfo": {
+					"spell": "disease"
+				},
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				]
+			}
+		}
+	},
+	"core:sphereOfPermanence": {
+		"text": {
+			"description": "{Sphere of Permanence}\n\nWielding this sphere renders your units immune to the Dispel Magic spell.\n\nWoG: Non-living troops that are not undead (golems, elementals, gargoyles, war machines) get +10 health."
+		},
+		"bonuses": {
+			"wogHealthNonLiving": {
+				"type": "STACK_HEALTH",
+				"val": 10,
+				"limiters": [
+					"allOf",
+					"CREATURES_ONLY",
+					[
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "LIVING"
+						},
+						"IS_UNDEAD"
+					]
+				]
+			}
+		}
+	},
+	"core:collarOfConjuring": {
+		"text": {
+			"description": "{Collar of Conjuring}\n\nWorn about the neck, this item increases the duration of all your spells by 1.\n\nWoG: Your spells also inflict 5% more damage."
+		},
+		"bonuses": {
+			"wogSpellDamage": {
+				"type": "SPELL_DAMAGE",
+				"subtype": "any",
+				"val": 5
+			}
+		}
+	},
+	"core:ringOfConjuring": {
+		"text": {
+			"description": "{Ring of Conjuring}\n\nWorn on a finger, this item increases the duration of all your spells by 2.\n\nWoG: Your spells also inflict 10% more damage."
+		},
+		"bonuses": {
+			"wogSpellDamage": {
+				"type": "SPELL_DAMAGE",
+				"subtype": "any",
+				"val": 10
+			}
+		}
+	},
+	"core:capeOfConjuring": {
+		"text": {
+			"description": "{Cape of Conjuring}\n\nWorn about the shoulders, this item increases the duration of all your spells by 3.\n\nWoG: Your spells also inflict 15% more damage."
+		},
+		"bonuses": {
+			"wogSpellDamage": {
+				"type": "SPELL_DAMAGE",
+				"subtype": "any",
+				"val": 15
+			}
+		}
+	},
+	"core:ringOfTheMagi": {
+		"text": {
+			"description": "{Ring of the Magi}\n\nAdd 50 rounds to spell duration.\n\nWoG: Your spells also inflict 20% more damage."
+		},
+		"bonuses": {
+			"wogSpellDamage": {
+				"type": "SPELL_DAMAGE",
+				"subtype": "any",
+				"val": 20
+			}
+		}
+	}
+}

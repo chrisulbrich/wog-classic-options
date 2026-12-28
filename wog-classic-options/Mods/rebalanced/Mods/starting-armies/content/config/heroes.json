@@ -1,0 +1,1115 @@
+{
+	"core:orrin": {
+		"army": [
+			{
+				"creature": "pikeman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "archer",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "marksman",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:valeska": {
+		"army": [
+			{
+				"creature": "archer",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "archer",
+				"min": 5,
+				"max": 5
+			},
+			{
+				"creature": "marksman",
+				"min": 1,
+				"max": 2
+			}
+		]
+	},
+	"core:edric": {
+		"army": [
+			{
+				"creature": "pikeman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "griffin",
+				"min": 2,
+				"max": 3
+			},
+			{
+				"creature": "griffin",
+				"min": 1,
+				"max": 3
+			}
+		]
+	},
+	"core:sylvia": {
+		"army": [
+			{
+				"creature": "pikeman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "archer",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "waterElemental",
+				"min": 1,
+				"max": 3
+			}
+		]
+	},
+	"core:lordHaart": {
+		"army": [
+			{
+				"creature": "pikeman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "archer",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "halberdier",
+				"min": 1,
+				"max": 2
+			}
+		]
+	},
+	"core:sorsha": {
+		"army": [
+			{
+				"creature": "pikeman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "archer",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "halberdier",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:christian": {
+		"army": [
+			{
+				"creature": "pikeman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "ballista",
+				"min": 1,
+				"max": 1
+			},
+			{
+				"creature": "archer",
+				"min": 1,
+				"max": 2
+			}
+		]
+	},
+	"core:tyris": {
+		"army": [
+			{
+				"creature": "pikeman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "archer",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "halberdier",
+				"min": 1,
+				"max": 4
+			}
+		]
+	},
+	"core:mephala": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			},
+			{
+				"creature": "marksman",
+				"min": 1,
+				"max": 2
+			}
+		]
+	},
+	"core:ufretin": {
+		"army": [
+			{
+				"creature": "battleDwarf",
+				"min": 5,
+				"max": 6
+			},
+			{
+				"creature": "battleDwarf",
+				"min": 4,
+				"max": 6
+			},
+			{
+				"creature": "battleDwarf",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:jenova": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			},
+			{
+				"creature": "woodElf",
+				"min": 1,
+				"max": 2
+			}
+		]
+	},
+	"core:ryland": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			},
+			{
+				"creature": "dendroidGuard",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:thorgrim": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			},
+			{
+				"creature": "dwarf",
+				"min": 2,
+				"max": 4
+			}
+		]
+	},
+	"core:ivor": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "woodElf",
+				"min": 2,
+				"max": 3
+			},
+			{
+				"creature": "grandElf",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:clancy": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			},
+			{
+				"creature": "dwarf",
+				"min": 1,
+				"max": 4
+			}
+		]
+	},
+	"core:kyrre": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			},
+			{
+				"creature": "woodElf",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:coronius": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			}
+		]
+	},
+	"core:uland": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			}
+		]
+	},
+	"core:elleshar": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			}
+		]
+	},
+	"core:gem": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:malcom": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			}
+		]
+	},
+	"core:melodia": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			}
+		]
+	},
+	"core:alagar": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			}
+		]
+	},
+	"core:aeris": {
+		"army": [
+			{
+				"creature": "centaur",
+				"min": 13,
+				"max": 17
+			},
+			{
+				"creature": "centaur",
+				"min": 5,
+				"max": 5
+			}
+		]
+	},
+	"core:piquedram": {
+		"army": [
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			}
+		]
+	},
+	"core:thane": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:josephine": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGolem",
+				"min": 2,
+				"max": 2
+			},
+			{
+				"creature": "stoneGolem",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:neela": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 4,
+				"max": 4
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:torosar": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "ballista",
+				"min": 1,
+				"max": 1
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:fafner": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:rissa": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:iona": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:astral": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:halon": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:serena": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:daremyth": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:theodorus": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:solmyr": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:cyra": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:aine": {
+		"army": [
+			{
+				"creature": "gremlin",
+				"min": 30,
+				"max": 40
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "stoneGargoyle",
+				"min": 2,
+				"max": 3
+			}
+		]
+	},
+	"core:straker": {
+		"army": [
+			{
+				"creature": "zombieLord",
+				"min": 4,
+				"max": 5
+			},
+			{
+				"creature": "zombieLord",
+				"min": 4,
+				"max": 5
+			},
+			{
+				"creature": "zombieLord",
+				"min": 4,
+				"max": 5
+			}
+		]
+	},
+	"core:vokial": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:moandor": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:charna": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:tamika": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:isra": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:clavius": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:galthran": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			}
+		]
+	},
+	"core:septienna": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:aislinn": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:sandro": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:nimbus": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:thant": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:xsi": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:vidomina": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:nagash": {
+		"army": [
+			{
+				"creature": "skeleton",
+				"min": 20,
+				"max": 30
+			},
+			{
+				"creature": "wight",
+				"min": 3,
+				"max": 3
+			},
+			{
+				"creature": "wight",
+				"min": 4,
+				"max": 6
+			}
+		]
+	},
+	"core:shakti": {
+		"army": [
+			{
+				"creature": "troglodyte",
+				"min": 30,
+				"max": 40
+			}
+		]
+	},
+	"core:gretchin": {
+		"army": [
+			{
+				"creature": "goblin",
+				"min": 15,
+				"max": 25
+			},
+			{
+				"creature": "goblin",
+				"min": 15,
+				"max": 25
+			}
+		]
+	},
+	"core:bron": {
+		"army": [
+			{
+				"creature": "gnoll",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "gnoll",
+				"min": 10,
+				"max": 15
+			},
+			{
+				"creature": "gnoll",
+				"min": 10,
+				"max": 15
+			}
+		]
+	},
+	"core:drakon": {
+		"army": [
+			{
+				"creature": "gnoll",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "gnoll",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "gnollMarauder",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:wystan": {
+		"army": [
+			{
+				"creature": "lizardman",
+				"min": 4,
+				"max": 5
+			},
+			{
+				"creature": "lizardman",
+				"min": 3,
+				"max": 5
+			},
+			{
+				"creature": "lizardWarrior",
+				"min": 1,
+				"max": 1
+			}
+		]
+	},
+	"core:voy": {
+		"army": [
+			{
+				"creature": "gnoll",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "lizardman",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "waterElemental",
+				"min": 1,
+				"max": 3
+			}
+		]
+	}
+}

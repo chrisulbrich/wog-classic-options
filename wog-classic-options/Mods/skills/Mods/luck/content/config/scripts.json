@@ -1,0 +1,13 @@
+{
+	"luckyStacks": {
+		"implements": "battleEvent",
+		"script": "battleEvent/luckyStacks",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	}
+}

@@ -1,0 +1,46 @@
+{
+	"core:luck": {
+		"base": {
+			"effects": {
+				"wogLuckTrigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "luckyStacks",
+					"val": 1
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Luck}\n\nBasic Luck increases your hero's luck by 1, and provides a chance that one stack will gain +2 Attack, +2 Defense and Fortune for a battle (each stack has a 10% chance).",
+			"effects": {
+				"wogLuckMastery": {
+					"type": "NONE",
+					"val": 1,
+					"stacking": "wogLuck.mastery",
+					"hidden": true
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Luck}\n\nAdvanced Luck increases your hero's luck by 2, and provides a chance that up to two stacks will gain +2 Attack, +2 Defense and Fortune for a battle (each stack has a 20% chance).",
+			"effects": {
+				"wogLuckMastery": {
+					"type": "NONE",
+					"val": 2,
+					"stacking": "wogLuck.mastery",
+					"hidden": true
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Luck}\n\nExpert Luck increases your hero's luck by 3, and provides a chance that up to three stacks will gain +2 Attack, +2 Defense and Fortune for a battle (each stack has a 30% chance).",
+			"effects": {
+				"wogLuckMastery": {
+					"type": "NONE",
+					"val": 3,
+					"stacking": "wogLuck.mastery",
+					"hidden": true
+				}
+			}
+		}
+	}
+}

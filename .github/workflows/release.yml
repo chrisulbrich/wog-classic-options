@@ -1,0 +1,25 @@
+# Pushing a tag like v0.8.0 creates a release with the mod ZIP and the presets.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the tag matches the mod version
+        run: grep -q "\"version\" : \"${GITHUB_REF_NAME#v}\"" wog-classic-options/mod.json
+      # The ZIP must be called exactly like the mod: VCMI takes the mod identifier from the file name.
+      - name: Pack the mod
+        run: zip -r -X wog-classic-options.zip wog-classic-options
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "$GITHUB_REF_NAME" --verify-tag
+          --title "WoG Classic Options ${GITHUB_REF_NAME#v}"
+          --notes-file release-notes.md
+          wog-classic-options.zip presets/*.txt

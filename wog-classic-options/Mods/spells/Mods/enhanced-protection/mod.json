@@ -1,0 +1,10 @@
+{
+	"name": "Enhanced Protection from the Elements (WoG 61)",
+	"description": "WoG option 61 (script 61). Protection from Air, Fire, Water and Earth also protect against the non-damage spells of their school: a protected troop resists Curse, Misfortune, Berserk and Blind (Fire), Weakness and Forgetfulness (Water), Disrupting Ray and Hypnotize (Air), Sorrow and Slow (Earth) with 20% chance if the protection was cast without the school skill, 33% at Basic and 50% at Advanced or Expert. As in WoG this works only against single-target casts by a hero, not against mass versions (Expert) or creature abilities. A resisted spell shows the magic resistance effect and is reported in the battle log.\n\nDifferences to WoG: the spell's own animation plays before the resistance effect, and a resisted Curse or Misfortune still removes Bless or Fortune (VCMI removes countered spells before the effect is applied). Advanced Forgetfulness counts as single-target here (WoG treated it as a mass spell).",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.7.0",
+	"modType": "Mechanics",
+	"scripts": [
+		"config/scripts.json"
+	]
+}

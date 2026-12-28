@@ -1,0 +1,17 @@
+{
+	"name": "Enhanced War Machines II (WoG 55)",
+	"description": "WoG option 55 (script 55), only the fixed values: Ballista damage 4-6 (H3: 2-3), First Aid Tent and Ammo Cart 150 health, all three cost 1000 gold.\n\nOff by default: the WoG mod's own 'Enhanced War Machines I' is on and changes the same war machines, so only one of the two can be active. Not included: the tent resurrecting troops, +10 movement per step with an Ammo Cart, catapults in normal combat and their critical hits, the limit on extra ballistas and tents.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.5.0",
+	"modType": "Mechanics",
+	"keepDisabled": true,
+	"conflicts": [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	]
+}

@@ -1,0 +1,28 @@
+{
+	"core:resistance": {
+		"basic": {
+			"description": "{Basic Resistance}\n\nEndows a hero's troops with 10% magic resistance.",
+			"effects": {
+				"main": {
+					"val": 10
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Resistance}\n\nEndows a hero's troops with 20% magic resistance.",
+			"effects": {
+				"main": {
+					"val": 20
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Resistance}\n\nEndows a hero's troops with 30% magic resistance.",
+			"effects": {
+				"main": {
+					"val": 30
+				}
+			}
+		}
+	}
+}

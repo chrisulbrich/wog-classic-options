@@ -1,0 +1,10 @@
+{
+	"name": "Resistance II (WoG 210)",
+	"description": "WoG option 210 (script 48). Magic resistance of the hero's troops raised to 10% / 20% / 30% (H3: 5% / 10% / 20%). The new combination artifact from WoG is not included.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.1.0",
+	"modType": "Skills",
+	"skills": [
+		"config/skills.json"
+	]
+}

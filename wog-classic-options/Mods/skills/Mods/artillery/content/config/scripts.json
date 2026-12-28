@@ -1,0 +1,13 @@
+{
+	"preBattleShot": {
+		"implements": "battleEvent",
+		"script": "battleEvent/preBattleShot",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	}
+}

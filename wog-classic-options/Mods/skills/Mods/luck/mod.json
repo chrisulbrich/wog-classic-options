@@ -1,0 +1,13 @@
+{
+	"name": "Luck (WoG 206)",
+	"description": "WoG option 206 (script 48). Besides the normal Luck bonus, each army stack of a hero with Luck has a 10/20/30% chance (Basic/Advanced/Expert) to get +2 Attack, +2 Defense and Fortune for the battle; at most one/two/three stacks. Lucky stacks are named in the battle log.\n\nDifferences to WoG: the bonus is given at the start of the battle, after the tactics phase.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.7.0",
+	"modType": "Skills",
+	"skills": [
+		"config/skills.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "Artillery (WoG 201)",
+	"description": "WoG option 201 (script 48). A hero with a Ballista fires once at the enemy army before the battle: 1-50 + hero level damage, doubled with an Ammo Cart and increased by another 100/200/300% with Basic/Advanced/Expert Artillery. Starting from a random army slot, the first enemy stack with at least two creatures loses whole creatures, never the entire stack. The kill is reported in the battle log.\n\nDifferences to WoG: the hero does not gain the extra experience for the killed creatures (one point each), and the shot happens after the tactics phase. In WoG this ran before the battle screen opened.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.7.0",
+	"modType": "Skills",
+	"skills": [
+		"config/skills.json"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"name": "Enhanced Artifacts (WoG 71)",
+	"description": "WoG option 71 (script 71). Pendants of Dispassion, Second Sight, Holiness, Free Will and Total Recall keep Basic Bloodlust, Air Shield, Bless, Stone Skin and Precision (shooters) on your troops; the four elemental orbs give the matching Protection spell; the Orb of Vulnerability gives Disease to enemy troops. Pendant of Life: +1/3/6/10/15/25/50 health for living troops of level 1-7. Pendant of Death: undead +5 Attack, +5 Defense, +1 Speed. Sphere of Permanence: +10 health for non-living troops. Collar/Ring/Cape of Conjuring and Ring of the Magi: +5/10/15/20% spell damage (20% as in WoG's description; the script code gave 50%). Several pendants and the diplomacy/life artifacts change their class (treasure/minor/major).\n\nAs in WoG, the spells are cast once at the start of combat for 50 rounds on the troops present then, so Dispel removes them for good. Differences to WoG: WoG's spell damage bonus only worked for the attacking hero (script bug); here it works for both. Not included: weekly creature upgrades by Dead Man's Boots, Vampire's Cowl, Amulet of the Undertaker, Centaur's Axe, Shield of the Dwarven Lords, Breastplate of Petrified Wood, Helm of the Alabaster Unicorn; the weekly creatures for wearing all four of the last ones; lower monster aggression from Statesman's Medal, Diplomat's Ring and Ambassador's Sash (all event driven).",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.6.0",
+	"modType": "Artifacts",
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"name" : "WoG Classic Options",
+	"description" : "Classic Wake of Gods 3.58 options for VCMI that the WoG mod does not cover yet. Each option is a submod that can be switched on or off in the Launcher, like the WoGify options dialog in the original WoG.",
+	"author" : "chrisulbrich (with Claude)",
+	"version" : "0.8.0",
+	"licenseName" : "GNU General Public License v2.0 or later",
+	"licenseURL" : "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+	"modType" : "Mechanics",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	// Load after the WoG mod so that our overrides win where both touch the same field
+	"softDepends" : [ "wake-of-gods" ],
+	"changelog" : {
+		"0.1.0" : [ "Enhanced secondary skills (WoG script 48)" ],
+		"0.2.0" : [ "Rebalanced Factions (WoG script 37): hero abilities (option 198) and starting armies (option 199)", "Checked against VCMI 1.8.0" ],
+		"0.3.0" : [ "Rebalanced Creatures (WoG option 37) as an extra submod, off by default" ],
+		"0.4.0" : [ "Mysticism I (WoG 35)", "Richer Treasure Chests (WoG 132)", "Enhanced Artifacts (WoG 71)", "Extended Creature Upgrades (WoG 173)" ],
+		"0.5.0" : [ "Neutral Town (WoG 67)", "Mithril from Windmills and Gardens (WoG 171)", "Enhanced War Machines II (WoG 55, fixed values only, off by default)" ],
+		"0.5.1" : [ "Enhanced Artifacts: Ring of the Magi +20% spell damage (WoG description) instead of +50% (WoG script code)" ],
+		"0.6.0" : [ "First options with Lua battle scripts", "Enhanced Artifacts: the spells are cast once at the start of combat for 50 rounds as in WoG, so Dispel removes them for good", "Enhanced Protection from the Elements (WoG 61), new group Spells" ],
+		"0.6.1" : [ "First Aid II (WoG 190): extra tents per hero level and Cure with every tent heal; needs the First Aid Tent module of Enhanced War Machines I" ],
+		"0.7.0" : [ "Artillery (WoG 201): ballista shot before the battle", "Luck (WoG 206): up to three lucky stacks per battle", "Eagle Eye II (WoG 202): counter beneficial enemy spells", "Enhanced Protection: a resisted spell shows the magic resistance effect" ],
+		"0.7.1" : [ "Living Scrolls (WoG 33): equipped spell scrolls cast their spell by themselves" ],
+		"0.8.0" : [ "First public version. Renamed from 'WoG Options' (wog-options) to 'WoG Classic Options' (wog-classic-options): remove the old mod before installing", "English only", "Presets renamed; new preset with the default options of WoG 3.58" ]
+	}
+}

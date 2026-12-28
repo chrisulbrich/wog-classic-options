@@ -1,0 +1,11 @@
+{
+	"core:ballista": {
+		"value": 1000
+	},
+	"core:firstAidTent": {
+		"value": 1000
+	},
+	"core:ammoCart": {
+		"value": 1000
+	}
+}

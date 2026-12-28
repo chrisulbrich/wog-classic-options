@@ -1,0 +1,141 @@
+{
+	"core:halfling": {
+		"growth": 14,
+		"upgrades": [
+			"rogue"
+		],
+		"faction": "conflux"
+	},
+	"core:rogue": {
+		"level": 1,
+		"growth": 14,
+		"cost": {
+			"gold": 90
+		},
+		"faction": "conflux"
+	},
+	"core:boar": {
+		"growth": 7,
+		"level": 2,
+		"upgrades": [
+			"nomad"
+		],
+		"faction": "conflux"
+	},
+	"core:nomad": {
+		"level": 2,
+		"faction": "conflux"
+	},
+	"wake-of-gods.messengersandemissaries:fireMessenger": {
+		"growth": 7,
+		"horde": 3,
+		"level": 3,
+		"cost": {
+			"gold": 250
+		},
+		"fightValue": 324,
+		"aiValue": 351,
+		"hitPoints": 30,
+		"speed": 5,
+		"attack": 8,
+		"defense": 8,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"upgrades": [
+			"airMessenger"
+		],
+		"abilities": {
+			"wogDoubleAttack": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1
+			}
+		},
+		"faction": "conflux"
+	},
+	"wake-of-gods.messengersandemissaries:airMessenger": {
+		"growth": 7,
+		"horde": 3,
+		"level": 3,
+		"cost": {
+			"gold": 300
+		},
+		"fightValue": 364,
+		"aiValue": 448,
+		"hitPoints": 30,
+		"speed": 8,
+		"attack": 10,
+		"defense": 8,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"abilities": {
+			"wogDoubleAttack": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1
+			},
+			"wogFlying": {
+				"type": "FLYING"
+			}
+		},
+		"faction": "conflux"
+	},
+	"wake-of-gods.creatures:werewolf": {
+		"level": 4,
+		"upgrades": [
+			"troll"
+		],
+		"faction": "conflux"
+	},
+	"core:troll": {
+		"growth": 4,
+		"level": 4,
+		"faction": "conflux"
+	},
+	"wake-of-gods.creatures:wogSorceress": {
+		"growth": 3,
+		"level": 5,
+		"upgrades": [
+			"enchanter"
+		],
+		"faction": "conflux"
+	},
+	"core:enchanter": {
+		"growth": 3,
+		"level": 5,
+		"faction": "conflux"
+	},
+	"wake-of-gods.creatures:hellSteed": {
+		"faction": "conflux"
+	},
+	"wake-of-gods.creatures:nightmare": {
+		"faction": "conflux"
+	},
+	"wake-of-gods.creatures:gorynych": {
+		"level": 7,
+		"cost": {
+			"gold": 3200,
+			"mercury": 1
+		},
+		"upgrades": [
+			"rustDragon"
+		],
+		"faction": "conflux"
+	},
+	"core:rustDragon": {
+		"level": 7,
+		"hitPoints": 300,
+		"cost": {
+			"gold": 5000,
+			"mercury": 5,
+			"sulfur": 0
+		},
+		"damage": {
+			"min": 30
+		},
+		"speed": 15,
+		"faction": "conflux"
+	}
+}

@@ -1,0 +1,36 @@
+{
+	"core:conflux": {
+		"town": {
+			"creatures": [
+				[
+					"halfling",
+					"rogue"
+				],
+				[
+					"boar",
+					"nomad"
+				],
+				[
+					"fireMessenger",
+					"airMessenger"
+				],
+				[
+					"werewolf",
+					"troll"
+				],
+				[
+					"wogSorceress",
+					"enchanter"
+				],
+				[
+					"hellSteed",
+					"nightmare"
+				],
+				[
+					"gorynych",
+					"rustDragon"
+				]
+			]
+		}
+	}
+}

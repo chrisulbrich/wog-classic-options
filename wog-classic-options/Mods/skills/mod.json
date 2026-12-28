@@ -1,0 +1,7 @@
+{
+	"name" : "Secondary Skills",
+	"description" : "Enhanced secondary skills from WoG (options page 2). Only the parts that VCMI can express as configuration are included; see the description of each option.",
+	"author" : "chrisulbrich (with Claude)",
+	"version" : "0.4.0",
+	"modType" : "Skills"
+}

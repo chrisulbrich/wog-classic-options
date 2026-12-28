@@ -1,0 +1,115 @@
+{
+	"core:treasureChest": {
+		"types": {
+			"treasureChest": {
+				"rewards": [
+					{
+						"appearChance": {
+							"max": 8
+						},
+						"resources": {
+							"gold": 2500
+						},
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"max": 8
+						},
+						"heroExperience": 2000,
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 8,
+							"max": 10
+						},
+						"resources": {
+							"gold": 3000
+						},
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 8,
+							"max": 10
+						},
+						"heroExperience": 2500,
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 10,
+							"max": 39
+						},
+						"mapDice": 0,
+						"resources": {
+							"gold": 1000
+						},
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 10,
+							"max": 39
+						},
+						"mapDice": 0,
+						"heroExperience": 500,
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 39,
+							"max": 68
+						},
+						"mapDice": 1,
+						"resources": {
+							"gold": 1500
+						},
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 39,
+							"max": 68
+						},
+						"mapDice": 1,
+						"heroExperience": 1000,
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 68,
+							"max": 96
+						},
+						"mapDice": 2,
+						"resources": {
+							"gold": 2000
+						},
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 68,
+							"max": 96
+						},
+						"mapDice": 2,
+						"heroExperience": 1500,
+						"removeObject": true
+					},
+					{
+						"appearChance": {
+							"min": 96
+						},
+						"mapDice": 3,
+						"message": 145,
+						"removeObject": true,
+						"artifacts": [
+							"@gainedArtifact"
+						]
+					}
+				]
+			}
+		}
+	}
+}

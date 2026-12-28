@@ -1,0 +1,10 @@
+{
+	"name": "Sorcery II (WoG 213)",
+	"description": "WoG option 213 (script 48). Spell damage bonus raised to +10% / +20% / +30% (H3: +5% / +10% / +15%).",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.1.0",
+	"modType": "Skills",
+	"skills": [
+		"config/skills.json"
+	]
+}

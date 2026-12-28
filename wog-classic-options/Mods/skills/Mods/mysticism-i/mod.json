@@ -1,0 +1,10 @@
+{
+	"name": "Mysticism I (WoG 35)",
+	"description": "WoG option 35 (script 35). Each day the hero regenerates 10% / 20% / 30% of maximum spell points, or the usual 2 / 3 / 4 if that is more (H3: 2 / 3 / 4).\n\nNot included: WoG gave AI heroes double the amount; the information features (predicting the next 'Week of', Mage Guild spells, spying on enemy heroes) need new user interface.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.4.0",
+	"modType": "Skills",
+	"skills": [
+		"config/skills.json"
+	]
+}

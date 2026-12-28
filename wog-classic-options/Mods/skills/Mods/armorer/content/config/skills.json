@@ -1,0 +1,28 @@
+{
+	"core:armorer": {
+		"basic": {
+			"description": "{Basic Armorer}\n\nReduces all damage inflicted against the hero's troops by 10%.",
+			"effects": {
+				"main": {
+					"val": 10
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Armorer}\n\nReduces all damage inflicted against the hero's troops by 15%.",
+			"effects": {
+				"main": {
+					"val": 15
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Armorer}\n\nReduces all damage inflicted against the hero's troops by 20%.",
+			"effects": {
+				"main": {
+					"val": 20
+				}
+			}
+		}
+	}
+}

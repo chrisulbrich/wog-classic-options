@@ -1,0 +1,37 @@
+{
+	"core:artillery": {
+		"basic": {
+			"description": "{Basic Artillery}\n\nBasic Artillery gives control of the ballista to the hero, allowing one shot with a 50% chance of doing double damage in combat and allows the ballista to deal an additional 100% damage to an enemy unit prior to a battle. It also lets a defending hero control arrow towers during a castle siege.",
+			"effects": {
+				"wogArtilleryMastery": {
+					"type": "NONE",
+					"val": 1,
+					"stacking": "wogArtillery.mastery",
+					"hidden": true
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Artillery}\n\nAdvanced Artillery gives control of the ballista to the hero, allowing two shots with a 75% chance of doing double damage in combat and allows the ballista to deal an additional 200% damage to an enemy unit prior to a battle. It also lets a defending hero control arrow towers during a castle siege.",
+			"effects": {
+				"wogArtilleryMastery": {
+					"type": "NONE",
+					"val": 2,
+					"stacking": "wogArtillery.mastery",
+					"hidden": true
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Artillery}\n\nExpert Artillery gives control of the ballista to the hero, allowing two shots which inflict double damage in combat and allows the ballista to deal an additional 300% damage to an enemy unit prior to a battle. It also lets a defending hero control arrow towers during a castle siege.",
+			"effects": {
+				"wogArtilleryMastery": {
+					"type": "NONE",
+					"val": 3,
+					"stacking": "wogArtillery.mastery",
+					"hidden": true
+				}
+			}
+		}
+	}
+}

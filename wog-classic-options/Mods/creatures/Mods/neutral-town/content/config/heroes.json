@@ -1,0 +1,394 @@
+{
+	"core:pasis": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty#override": {
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "werewolf",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "werewolf",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "werewolf",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"name": "Werewolves",
+				"tooltip": "Creature Bonus: Werewolves",
+				"description": "Werewolves and Trolls under Pasis' command receive +2 Attack, +1 Defense and +2 Damage."
+			}
+		}
+	},
+	"core:thunar": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty#override": {
+			"secondary": "estates"
+		},
+		"texts": {
+			"specialty": {
+				"name": "Estates",
+				"tooltip": "Secondary Skill Bonus: Estates",
+				"description": "Thunar receives a 5% per level bonus to her Estates skill."
+			}
+		}
+	},
+	"core:ignissa": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty#override": {
+			"creature": "ballista",
+			"creatureLevel": 5
+		},
+		"texts": {
+			"specialty": {
+				"name": "Ballista",
+				"tooltip": "Artillery Bonus: Ballista",
+				"description": "Ignissa increases the Attack and Defense skills of any Ballista under her command for each level she attains after 4th level."
+			}
+		}
+	},
+	"core:lacus": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"attack": {
+					"limiters": [],
+					"subtype": null,
+					"type": "STACKS_SPEED",
+					"val": 2
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"name": "Speed",
+				"tooltip": "Creature Bonus: Speed",
+				"description": "All creatures under Lacus' command receive +2 speed.\n\nWith Rebalanced Hero Abilities: starting primary skills -2 Attack, -1 Defense."
+			}
+		}
+	},
+	"core:monere": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty#override": {
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wogSorceress",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wogSorceress",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wogSorceress",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"name": "Sorceresses",
+				"tooltip": "Creature Bonus: Sorceresses",
+				"description": "Sorceresses and Enchanters under Monere's command receive +3 Attack, +3 Defense and +3 Damage."
+			}
+		}
+	},
+	"core:erdamon": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty#override": {
+			"secondary": "armorer"
+		},
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "advanced"
+			}
+		],
+		"texts": {
+			"specialty": {
+				"name": "Armorer",
+				"tooltip": "Secondary Skill Bonus: Armorer",
+				"description": "Erdamon receives a 5% per level bonus to his Armorer skill."
+			}
+		}
+	},
+	"core:fiur": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty#override": {
+			"creature": "fireMessenger"
+		},
+		"texts": {
+			"specialty": {
+				"name": "Fire Messengers",
+				"tooltip": "Creature Bonus: Fire Messengers",
+				"description": "Fiur increases the Attack and Defense skills of any Fire Messengers and Air Messengers he commands for each level he attains after 3rd level."
+			}
+		}
+	},
+	"core:kalt": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		],
+		"specialty#override": {
+			"secondary": "learning"
+		},
+		"texts": {
+			"specialty": {
+				"name": "Learning",
+				"tooltip": "Secondary Skill Bonus: Learning",
+				"description": "Kalt always has his nose buried in a book and receives a 5% per level bonus to his Learning skill."
+			}
+		}
+	},
+	"core:luna": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	},
+	"core:brissa": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	},
+	"core:ciele": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	},
+	"core:labetha": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	},
+	"core:inteus": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	},
+	"core:aenain": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	},
+	"core:gelare": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	},
+	"core:grindan": {
+		"army": [
+			{
+				"creature": "halfling",
+				"min": 30,
+				"max": 45
+			},
+			{
+				"creature": "boar",
+				"min": 2,
+				"max": 6
+			}
+		]
+	}
+}

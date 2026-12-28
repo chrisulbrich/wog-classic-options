@@ -1,0 +1,16 @@
+{
+	"name": "First Aid II (WoG 190)",
+	"description": "WoG option 190 (script 64, First Aid Enhanced). A hero with First Aid gets one extra First Aid Tent per hero level for each battle (two per level with the First Aid specialty: Rion, Gem, Verdish); a hero without a tent gets that many tents. Every heal of the tents also casts Cure on the healed stack at the hero's First Aid level (Expert: Mass Cure) with spell power equal to the number of tents. Needs the First Aid Tent module of Enhanced War Machines I (WoG mod), whose tent heal does not grow with the number of tents.\n\nDifferences to WoG: the specialty's temporary Cure, Animate Dead and Resurrection spells and the restored tent after battle are missing (they need scripts outside combat). The extra heal action of Enhanced War Machines I that restores fallen stacks does not cast Cure.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.6.1",
+	"modType": "Skills",
+	"depends": [
+		"wake-of-gods.mapobjects.enhanced-war-machines-i.firstaidtent"
+	],
+	"skills": [
+		"config/skills.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	]
+}

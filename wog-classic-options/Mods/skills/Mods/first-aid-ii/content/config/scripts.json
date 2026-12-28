@@ -1,0 +1,18 @@
+{
+	"firstAidII": {
+		"implements": "battleEvent",
+		"script": "battleEvent/firstAidII",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"core:healAction": {
+		"patches": {
+			"append": "battleAction/firstAidIICure"
+		}
+	}
+}

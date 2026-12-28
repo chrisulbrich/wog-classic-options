@@ -1,0 +1,10 @@
+{
+	"livingScrolls": {
+		"implements": "battleEvent",
+		"script": "battleEvent/livingScrolls",
+		"patches": [],
+		"priority": 0,
+		"schema": { "properties": {}, "additionalProperties": false },
+		"description": ""
+	}
+}

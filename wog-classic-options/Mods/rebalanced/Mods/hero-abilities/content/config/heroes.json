@@ -1,0 +1,1726 @@
+{
+	"core:sylvia": {
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "expert"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 300
+				},
+				"wogBlessingMovement": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementLand",
+					"val": 200
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Receives a 5% per level bonus to Navigation skill percentage.\n\nWoG: Blessing: +300 gold per day. Blessing: +200 movement points on land per day."
+			}
+		}
+	},
+	"core:sorsha": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 200
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Swordsmen or Crusaders for each level attained after 4th level.\n\nWoG: Blessing: +200 gold per day."
+			}
+		}
+	},
+	"core:christian": {
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 1
+				},
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": -1
+				},
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 150
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skill of any Ballista for each level attained after 4th level.\n\nWoG: Starting primary skills adjusted: +1 Attack, -1 Defense. Blessing: +150 gold per day."
+			}
+		}
+	},
+	"core:tyris": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 250
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Cavaliers or Champions for each level attained after 6th level.\n\nWoG: Blessing: +250 gold per day."
+			}
+		}
+	},
+	"core:adela": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		]
+	},
+	"core:cuthbert": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 3
+				},
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 150
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Blessing: +3 spell points per day. Blessing: +150 gold per day."
+			}
+		}
+	},
+	"core:adelaide": {
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "advanced"
+			}
+		],
+		"spellbook": [
+			"frostRing",
+			"visions",
+			"cure"
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 3
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Frost Ring with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Blessing: +3 spell points per day."
+			}
+		}
+	},
+	"core:ingham": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 250
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Monks or Zealots for each level attained after 5th level.\n\nWoG: Blessing: +250 gold per day."
+			}
+		}
+	},
+	"core:sanya": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 3
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Receives a 5% per level bonus to Eagle Eye skill percentage.\n\nWoG: Blessing: +3 spell points per day."
+			}
+		}
+	},
+	"core:loynis": {
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Prayer with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Attack."
+			}
+		}
+	},
+	"core:ufretin": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"dwarf2battleDwarf": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "battleDwarf",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "dwarf"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Dwarves to Battle Dwarves."
+			}
+		}
+	},
+	"core:ryland": {
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "advanced"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 200
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Dendroid Guards or Soldiers for each level attained after 5th level.\n\nWoG: Blessing: +200 gold per day."
+			}
+		}
+	},
+	"core:clancy": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "unicorn",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "unicorn",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "unicorn",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+3 Attack, +2 Defense, +1 Damage for Unicorns and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:kyrre": {
+		"specialty": {
+			"bonuses": {
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": -2
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Receives a 5% per level bonus to Logistics skill percentage.\n\nWoG: Starting primary skills adjusted: -2 Defense."
+			}
+		}
+	},
+	"core:uland": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "advanced"
+			}
+		]
+	},
+	"core:gem": {
+		"spellbook": [
+			"bless"
+		]
+	},
+	"core:melodia": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			}
+		],
+		"spellbook": [
+			"fortune",
+			"viewAir"
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 3
+				},
+				"wogBlessingMovement": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementLand",
+					"val": 200
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Fortune with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Blessing: +3 spell points per day. Blessing: +200 movement points on land per day."
+			}
+		}
+	},
+	"core:alagar": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"spellbook": [
+			"iceBolt",
+			"visions",
+			"cure"
+		]
+	},
+	"core:aeris": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 200
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Pegasi or Silver Pegasi for each level attained after 4th level.\n\nWoG: Blessing: +200 gold per day."
+			}
+		}
+	},
+	"core:thane": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 4
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Genies or Master Genies for each level attained after 5th level.\n\nWoG: Blessing: +4 spell points per day."
+			}
+		}
+	},
+	"core:josephine": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"ironGolem2stoneGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "stoneGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "ironGolem"
+						}
+					]
+				},
+				"stoneGargoyle2stoneGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "stoneGolem",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "stoneGargoyle"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Stone Golems and Stone Gargoyles to Iron Golems."
+			}
+		}
+	},
+	"core:torosar": {
+		"skills": [
+			{
+				"skill": "tactics",
+				"level": "basic"
+			},
+			{
+				"skill": "artillery",
+				"level": "basic"
+			}
+		]
+	},
+	"core:fafner": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "naga",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "naga",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "naga",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+3 Attack, +1 Defense, +1 Damage for Nagas and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:iona": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 100
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Genies or Master Genies for each level attained after 5th level.\n\nWoG: Blessing: +100 gold per day."
+			}
+		}
+	},
+	"core:astral": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			}
+		],
+		"spellbook": [
+			"hypnotize",
+			"lightningBolt"
+		]
+	},
+	"core:daremyth": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 3
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Fortune with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Blessing: +3 spell points per day."
+			}
+		}
+	},
+	"core:theodorus": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"mage2archMage": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "archMage",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "mage"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Magi to Arch Magi."
+			}
+		}
+	},
+	"core:solmyr": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "advanced"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Chain Lightning with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:cyra": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		]
+	},
+	"core:rashka": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "efreet",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "efreet",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+3 Attack, +3 Defense for Efreet and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:pyre": {
+		"skills": [
+			{
+				"skill": "artillery",
+				"level": "advanced"
+			}
+		]
+	},
+	"core:nymus": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "pitFiend",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "pitFiend",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "pitFiend",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+2 Attack, +3 Defense, +1 Damage for Pit Fiends and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:xyron": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "fireMagic",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				},
+				"wogStartKnowledge": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.knowledge",
+					"val": 1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Inferno with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Spell Power, +1 Knowledge."
+			}
+		}
+	},
+	"core:olema": {
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 3
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Blessing: +3 spell points per day."
+			}
+		}
+	},
+	"core:xarfax": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "advanced"
+			},
+			{
+				"skill": "leadership",
+				"level": "advanced"
+			}
+		],
+		"spellbook": [
+			"fireball",
+			"magicArrow",
+			"visions"
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				},
+				"wogStartKnowledge": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.knowledge",
+					"val": 1
+				},
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 150
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Fireball with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Spell Power, +1 Knowledge. Blessing: +150 gold per day."
+			}
+		}
+	},
+	"core:straker": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"walkingDead2zombieLord": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "zombieLord",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "walkingDead"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Walking Dead to Zombies."
+			}
+		}
+	},
+	"core:vokial": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 1
+				},
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": -1
+				},
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "vampire",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "vampire",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+2 Attack, +2 Defense for Vampires and their upgrades (fixed bonus, independent of hero level).\n\nWoG: Starting primary skills adjusted: +1 Attack, -1 Defense."
+			}
+		}
+	},
+	"core:charna": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wight",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wight",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wight",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+3 Attack, +3 Defense, +3 Damage for Wights and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:tamika": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "blackKnight",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "blackKnight",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+3 Attack, +3 Defense for Black Knights and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:septienna": {
+		"skills": [
+			{
+				"skill": "necromancy",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			}
+		],
+		"spellbook": [
+			"deathRipple",
+			"visions",
+			"forceField"
+		]
+	},
+	"core:aislinn": {
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": -1
+				},
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Meteor Shower with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Attack, -1 Spell Power."
+			}
+		}
+	},
+	"core:thant": {
+		"spellbook": [
+			"stoneSkin"
+		],
+		"specialty": {
+			"spellScalingPercentage": null,
+			"bonuses": {
+				"skeleton2skeletonWarrior": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "skeletonWarrior",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "skeleton"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Skeletons to Skeleton Warriors."
+			}
+		}
+	},
+	"core:xsi": {
+		"specialty": {
+			"spellFixedAdditive": null,
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": -1
+				},
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 1
+				},
+				"lich2powerLich": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "powerLich",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "lich"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Liches to Power Liches.\n\nWoG: Starting primary skills adjusted: -1 Attack, +1 Defense."
+			}
+		}
+	},
+	"core:gunnar": {
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": -1
+				},
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Receives a 5% per level bonus to Logistics skill percentage.\n\nWoG: Starting primary skills adjusted: -1 Attack, -1 Defense."
+			}
+		}
+	},
+	"core:synca": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "manticore",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "manticore",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "manticore",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+1 Attack, +3 Defense, +1 Damage for Manticores and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:alamar": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "advanced"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -2
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Resurrection with increased effect, based on his level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -2 Spell Power."
+			}
+		}
+	},
+	"core:jeddite": {
+		"spellbook": [
+			"blind"
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Resurrection with increased effect, based on his level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:deemer": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "scouting",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -2
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Meteor Shower with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -2 Spell Power."
+			}
+		}
+	},
+	"core:darkstorn": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "learning",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			}
+		]
+	},
+	"core:yog": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"cyclop2cyclopKing": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "cyclopKing",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "cyclop"
+						}
+					]
+				},
+				"ogreMage2cyclopKing": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "cyclopKing",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "ogreMage"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Cyclopes and Ogre Magi to Cyclops Kings."
+			}
+		}
+	},
+	"core:gurnisson": {
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "archery",
+				"level": "basic"
+			}
+		]
+	},
+	"core:shiva": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "roc",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "roc",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "roc",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+1 Attack, +3 Defense, +1 Damage for Rocs and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:krellion": {
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 200
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skills of any Ogres or Ogre Magi for each level attained after 4th level.\n\nWoG: Blessing: +200 gold per day."
+			}
+		}
+	},
+	"core:vey": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "advanced"
+			},
+			{
+				"skill": "leadership",
+				"level": "advanced"
+			}
+		]
+	},
+	"core:dessa": {
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Receives a 5% per level bonus to Logistics skill percentage.\n\nWoG: Starting primary skills adjusted: -1 Attack."
+			}
+		}
+	},
+	"core:zubin": {
+		"specialty": {
+			"spellFixedAdditive": null,
+			"bonuses": {
+				"orc2orcChieftain": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "orcChieftain",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "orc"
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Can upgrade Orcs to Orc Chieftains."
+			}
+		}
+	},
+	"core:gerwulf": {
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 3
+				},
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": -3
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Attack and Defense skill of any Ballista for each level attained after 4th level.\n\nWoG: Starting primary skills adjusted: +3 Attack, -3 Defense."
+			}
+		}
+	},
+	"core:broghild": {
+		"specialty": {
+			"creature": null,
+			"bonuses": {
+				"wogDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wyvern",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"wogDamage": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wyvern",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "+3 Defense, +1 Damage for Wyverns and their upgrades (fixed bonus, independent of hero level)."
+			}
+		}
+	},
+	"core:mirlanda": {
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "fireMagic",
+				"level": "basic"
+			}
+		],
+		"spellbook": [
+			"weakness",
+			"blind"
+		]
+	},
+	"core:rosic": {
+		"spellbook": [
+			"magicArrow",
+			"bless"
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingMana": {
+					"type": "MANA_REGENERATION",
+					"val": 4
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Receives a 5% per level bonus to Mysticism skill.\n\nWoG: Blessing: +4 spell points per day."
+			}
+		}
+	},
+	"core:voy": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "expert"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogBlessingGold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "resource.gold",
+					"val": 300
+				},
+				"wogBlessingMovement": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementLand",
+					"val": 200
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Receives a 5% per level bonus to Navigation skill percentage.\n\nWoG: Blessing: +300 gold per day. Blessing: +200 movement points on land per day."
+			}
+		}
+	},
+	"core:merist": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "learning",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			}
+		]
+	},
+	"core:lacus": {
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": -2
+				},
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Water/Ice elementals receive +2 Att.\n\nWoG: Starting primary skills adjusted: -2 Attack, -1 Defense."
+			}
+		}
+	},
+	"core:monere": {
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "intelligence",
+				"level": "basic"
+			}
+		]
+	},
+	"core:luna": {
+		"spellbook": [
+			"fireWall",
+			"visions"
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Damage from Fire Walls is doubled.\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:brissa": {
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Haste with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:ciele": {
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "When cast, Magic Arrow damage is increased 50%.\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:labetha": {
+		"skills": [
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "When cast, Stone Skin is increased +3.\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:inteus": {
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "fireMagic",
+				"level": "advanced"
+			}
+		],
+		"spellbook": [
+			"bloodlust",
+			"visions"
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Bloodlust with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			},
+			"biography": "At an early age, Inteus' mastery of fire earned him a spot with a troupe of entertainers.  Some believed he was the son of a Fire Elemental.  One night, he felt a calling and left his profession.  Now he serves the Conflux."
+		}
+	},
+	"core:aenain": {
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "When cast, Disrupting Ray is increased +2.\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:gelare": {
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases kingdom's income by 350 gold per day.\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:grindan": {
+		"skills": [
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartSpellpower": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.spellpower",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases kingdom's income by 350 gold per day.\n\nWoG: Starting primary skills adjusted: -1 Spell Power."
+			}
+		}
+	},
+	"core:sirMullich": {
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"wogStartAttack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": -1
+				},
+				"wogStartDefence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": -1
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "All creatures receive +2 speed.\n\nWoG: Starting primary skills adjusted: -1 Attack, -1 Defense."
+			}
+		}
+	}
+}

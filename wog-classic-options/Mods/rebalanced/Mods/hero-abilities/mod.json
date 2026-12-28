@@ -1,0 +1,10 @@
+{
+	"name" : "Rebalanced Hero Abilities (WoG 198)",
+	"description" : "WoG option 198 (script 37). 73 heroes get changed starting skills, spells, specialties or primary skills, and some get daily 'blessings' (gold, spell points or movement). The specialty description of each changed hero lists the WoG changes.\n\nDifferences to WoG:\n- Changed starting primary skills are a permanent bonus of the hero (same totals, shown in the hero screen).\n- 12 heroes should always start with a Ballista or First Aid Tent (Christian, Rion, Gem, Torosar, Pyre, Vokial, Arlach, Zubin, Gerwulf, Verdish, Pasis, Ignissa). VCMI cannot give start artifacts per hero; they get it only with the usual chance from their army.\n- Coronius' blessing of 200 experience per day is missing (no such bonus in VCMI).\n- Hero texts are English only.",
+	"author" : "chrisulbrich (with Claude)",
+	"version" : "0.2.0",
+	"modType" : "Heroes",
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

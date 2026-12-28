@@ -1,0 +1,37 @@
+{
+	"core:eagleEye": {
+		"basic": {
+			"description": "{Basic Eagle Eye}\n\nBasic Eagle Eye gives your hero a 40% chance to learn any 1st or 2nd level spell used in combat and gives a 10% chance to counter a beneficial spell cast by the enemy.",
+			"effects": {
+				"wogEagleEyeChance": {
+					"type": "NONE",
+					"val": 10,
+					"stacking": "wogEagleEye.chance",
+					"hidden": true
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Eagle Eye}\n\nAdvanced Eagle Eye gives your hero a 50% chance to learn any spell up to 3rd level used in combat and gives a 20% chance to counter a beneficial spell cast by the enemy.",
+			"effects": {
+				"wogEagleEyeChance": {
+					"type": "NONE",
+					"val": 20,
+					"stacking": "wogEagleEye.chance",
+					"hidden": true
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Eagle Eye}\n\nExpert Eagle Eye gives your hero a 60% chance to learn any spell up to 4th level used in combat and gives a 30% chance to counter a beneficial spell cast by the enemy.",
+			"effects": {
+				"wogEagleEyeChance": {
+					"type": "NONE",
+					"val": 30,
+					"stacking": "wogEagleEye.chance",
+					"hidden": true
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"core:spellScroll": {
+		"bonuses": {
+			"wogLivingScrolls": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "livingScrolls",
+				"val": 1,
+				"stacking": "wogLivingScrolls"
+			}
+		}
+	}
+}

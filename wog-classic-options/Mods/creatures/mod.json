@@ -1,0 +1,7 @@
+{
+	"name": "Creatures",
+	"description": "WoG options that change creatures. Only the parts that VCMI can express as configuration are included; see the description of each option.",
+	"author": "chrisulbrich (with Claude)",
+	"version": "0.5.0",
+	"modType": "Creatures"
+}
