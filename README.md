@@ -4,6 +4,8 @@ Classic options of **Wake of Gods 3.58** for [VCMI](https://github.com/vcmi/vcmi
 
 The mod adds options that VCMI and the mod "In The Wake of Gods" do not cover yet. It works with the official VCMI app on Windows, iPad and other platforms; it only uses JSON configuration and Lua battle scripts.
 
+**[Download the latest release](https://github.com/chrisulbrich/wog-classic-options/releases/latest)**
+
 > Unofficial fan project, made with the help of Claude (AI). Not affiliated with the VCMI team, the WoG team or Ubisoft.
 
 ## What you need
@@ -14,26 +16,24 @@ The mod adds options that VCMI and the mod "In The Wake of Gods" do not cover ye
 
 ## Installation
 
-1. Open the **Releases** page of this repository and download `wog-classic-options.zip` and one preset (`.txt`). Do not use the green "Code → Download ZIP" button.
+1. Download [`wog-classic-options.zip`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-options.zip) and one [preset](#presets) (`.txt`). Do not use the green "Code → Download ZIP" button.
 2. **Do not rename the ZIP and do not unpack it.** VCMI takes the name of the mod from the file name. If your browser saved it as `wog-classic-options (1).zip`, rename it back to `wog-classic-options.zip`.
 3. In the VCMI Launcher choose **Import files** and select the ZIP.
 4. Open the preset file in a text editor (iPad: Files app or Notes), select **all** of the text and copy it.
-5. In the Launcher open **Start game → Mod preset → From clipboard**. Missing mods are downloaded, then the preset is active.
+5. In the Launcher open **Game → Mod Preset → Import from Clipboard**. Missing mods are downloaded, then the preset is active.
 6. Start a **new game**. Options do not change games that are already running.
 
 Install the mod first and the preset second. The other way round the Launcher waits for the missing mod.
 
 **Update:** import the new ZIP the same way; it replaces the old version. Then import the preset again.
 
-**Coming from "WoG Options" (`wog-options`):** this is the former name of the mod. Remove it before you install this version.
-
 ## Presets
 
 | File | What it does |
 |---|---|
-| `wog-classic-defaults.txt` | **WoG Classic (3.58 defaults)**: the options that were switched on by default in WoG 3.58f |
-| `wog-classic-plus.txt` | **WoG Classic Plus**: also Neutral Town, Rebalanced Heroes and Armies, Enhanced Artifacts and more |
-| `wog-classic-plus-rebalanced-creatures.txt` | **WoG Classic Plus + Rebalanced Creatures**: additionally WoG option 37 |
+| [`wog-classic-defaults.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-defaults.txt) | **WoG Classic (3.58 defaults)**: the options that were switched on by default in WoG 3.58f |
+| [`wog-classic-plus.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-plus.txt) | **WoG Classic Plus**: also Neutral Town, Rebalanced Heroes and Armies, Enhanced Artifacts and more |
+| [`wog-classic-plus-rebalanced-creatures.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-plus-rebalanced-creatures.txt) | **WoG Classic Plus + Rebalanced Creatures**: additionally WoG option 37 |
 
 Original WoG options that neither VCMI nor one of the mods offers are missing in all presets. This includes most options that need scripts on the adventure map, such as Week of Monsters or the Loan Bank.
 
