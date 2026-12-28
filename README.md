@@ -16,7 +16,7 @@ The mod adds options that VCMI and the mod "In The Wake of Gods" do not cover ye
 
 ## Installation
 
-1. Download [`wog-classic-options.zip`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-options.zip) and one [preset](#presets) (`.txt`). Do not use the green "Code → Download ZIP" button.
+1. Download [`wog-classic-options.zip`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-options.zip) and one [preset](#presets) (`preset_….txt`). Do not use the green "Code → Download ZIP" button.
 2. **Do not rename the ZIP and do not unpack it.** VCMI takes the name of the mod from the file name. If your browser saved it as `wog-classic-options (1).zip`, rename it back to `wog-classic-options.zip`.
 3. In the VCMI Launcher choose **Import files** and select the ZIP.
 4. Open the preset file in a text editor (iPad: Files app or Notes), select **all** of the text and copy it.
@@ -31,9 +31,9 @@ Install the mod first and the preset second. The other way round the Launcher wa
 
 | File | What it does |
 |---|---|
-| [`wog-classic-defaults.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-defaults.txt) | **WoG Classic (3.58 defaults)**: the options that were switched on by default in WoG 3.58f |
-| [`wog-classic-plus.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-plus.txt) | **WoG Classic Plus**: also Neutral Town, Rebalanced Heroes and Armies, Enhanced Artifacts and more |
-| [`wog-classic-plus-rebalanced-creatures.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/wog-classic-plus-rebalanced-creatures.txt) | **WoG Classic Plus + Rebalanced Creatures**: additionally WoG option 37 |
+| [`preset_wog-classic-defaults.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/preset_wog-classic-defaults.txt) | **WoG Classic (3.58 defaults)**: the options that were switched on by default in WoG 3.58f |
+| [`preset_wog-classic-plus.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/preset_wog-classic-plus.txt) | **WoG Classic Plus**: also Neutral Town, Rebalanced Heroes and Armies, Enhanced Artifacts and more |
+| [`preset_wog-classic-plus-rebalanced-creatures.txt`](https://github.com/chrisulbrich/wog-classic-options/releases/latest/download/preset_wog-classic-plus-rebalanced-creatures.txt) | **WoG Classic Plus + Rebalanced Creatures**: additionally WoG option 37 |
 
 Original WoG options that neither VCMI nor one of the mods offers are missing in all presets. This includes most options that need scripts on the adventure map, such as Week of Monsters or the Loan Bank.
 

@@ -16,11 +16,21 @@ jobs:
       # The ZIP must be called exactly like the mod: VCMI takes the mod identifier from the file name.
       - name: Pack the mod
         run: zip -r -X wog-classic-options.zip wog-classic-options
-      - name: Create the release
+      # If the tag was moved, the release exists already: keep its text, replace the files.
+      - name: Create or update the release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: >
-          gh release create "$GITHUB_REF_NAME" --verify-tag
-          --title "WoG Classic Options ${GITHUB_REF_NAME#v}"
-          --notes-file release-notes.md
-          wog-classic-options.zip presets/*.txt
+        run: |
+          files=(wog-classic-options.zip presets/preset_*.txt)
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" --clobber "${files[@]}"
+            gh release view "$GITHUB_REF_NAME" --json assets --jq '.assets[].name' | while read -r name; do
+              if ! printf '%s\n' "${files[@]##*/}" | grep -qxF -- "$name"; then
+                gh release delete-asset "$GITHUB_REF_NAME" "$name" --yes < /dev/null
+              fi
+            done
+          else
+            gh release create "$GITHUB_REF_NAME" --verify-tag \
+              --title "WoG Classic Options ${GITHUB_REF_NAME#v}" \
+              --notes-file release-notes.md "${files[@]}"
+          fi
