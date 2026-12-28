@@ -11,7 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check that the tag matches the mod version
-        run: grep -q "\"version\" : \"${GITHUB_REF_NAME#v}\"" wog-classic-options/mod.json
+        run: |
+          grep -q "\"version\" : \"${GITHUB_REF_NAME#v}\"" wog-classic-options/mod.json
       # The ZIP must be called exactly like the mod: VCMI takes the mod identifier from the file name.
       - name: Pack the mod
         run: zip -r -X wog-classic-options.zip wog-classic-options
